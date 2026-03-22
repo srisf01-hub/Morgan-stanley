@@ -1,0 +1,16 @@
+{
+  "baseline_logistic_regression": {
+    "accuracy": 0.884,
+    "precision": 0.4,
+    "recall": 0.0351,
+    "f1": 0.0645,
+    "roc_auc": 0.7414
+  },
+  "random_forest_final_model": {
+    "accuracy": 0.88,
+    "precision": 0.44,
+    "recall": 0.193,
+    "f1": 0.2683,
+    "roc_auc": 0.7501
+  }
+}
